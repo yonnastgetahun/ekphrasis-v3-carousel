@@ -1,0 +1,128 @@
+{
+  "project": "ekphrasis-second-edition",
+  "stories": [
+    {
+      "id": "US-001",
+      "title": "Project Scaffolding",
+      "priority": 1,
+      "acceptanceCriteria": [
+        "Next.js app created with App Router",
+        "Tailwind CSS configured with dark theme",
+        "GSAP + ScrollTrigger installed",
+        "Google Fonts loaded (Cormorant Garamond, Inter)",
+        "Static export configured for Vercel",
+        "npm run build succeeds"
+      ],
+      "passes": false
+    },
+    {
+      "id": "US-002",
+      "title": "Content Data Structure",
+      "priority": 1,
+      "acceptanceCriteria": [
+        "All 12 poem-artwork pairs stored in content/poems.ts",
+        "Each entry has id, poemLines, artistName, artworkTitle, galleryName, imagePath",
+        "Poem text matches PDF exactly",
+        "Images referenced from public/images/"
+      ],
+      "passes": true
+    },
+    {
+      "id": "US-003",
+      "title": "Opening Section",
+      "priority": 2,
+      "acceptanceCriteria": [
+        "Dark screen on load",
+        "Title fades in",
+        "Subtitle and author name appear",
+        "Scroll prompt animation",
+        "Context line about Seattle 2014"
+      ],
+      "passes": false
+    },
+    {
+      "id": "US-004",
+      "title": "Artwork Section",
+      "priority": 2,
+      "acceptanceCriteria": [
+        "Artwork image fills viewport",
+        "Image lazy-loaded",
+        "Image pinned during scroll",
+        "Mobile portrait-optimized"
+      ],
+      "passes": false
+    },
+    {
+      "id": "US-005",
+      "title": "Poem Reveal Animation",
+      "priority": 2,
+      "acceptanceCriteria": [
+        "Poem text appears line-by-line on scroll",
+        "Dark gradient backdrop for readability",
+        "Gallery attribution appears subtly",
+        "Cormorant Garamond typography centered"
+      ],
+      "passes": false
+    },
+    {
+      "id": "US-006",
+      "title": "Gallery Transitions",
+      "priority": 3,
+      "acceptanceCriteria": [
+        "Dark breath section between pairs",
+        "Gallery name appears on gallery change",
+        "Smooth opacity transitions"
+      ],
+      "passes": false
+    },
+    {
+      "id": "US-007",
+      "title": "Closing Section",
+      "priority": 3,
+      "acceptanceCriteria": [
+        "Reflection space after 12th pair",
+        "Bio text displayed",
+        "Publication credit shown",
+        "Epigraph from Richard Kenney"
+      ],
+      "passes": false
+    },
+    {
+      "id": "US-008",
+      "title": "Mobile Experience",
+      "priority": 2,
+      "acceptanceCriteria": [
+        "Pure vertical scroll",
+        "Touch-friendly",
+        "Images scale correctly",
+        "Text readable without zooming",
+        "60fps scroll performance"
+      ],
+      "passes": false
+    },
+    {
+      "id": "US-009",
+      "title": "Desktop Experience",
+      "priority": 3,
+      "acceptanceCriteria": [
+        "Wider layouts for large screens",
+        "Side-by-side option on wide viewports",
+        "Max content width capped",
+        "Keyboard navigation works"
+      ],
+      "passes": false
+    },
+    {
+      "id": "US-010",
+      "title": "Vercel Deployment",
+      "priority": 1,
+      "acceptanceCriteria": [
+        "Static export builds successfully",
+        "Deploys to Vercel without errors",
+        "All images load correctly",
+        "Lighthouse score > 90"
+      ],
+      "passes": false
+    }
+  ]
+}

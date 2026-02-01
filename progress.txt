@@ -1,0 +1,7 @@
+# Progress Log — Ekphrasis Second Edition
+
+## 2026-01-30
+- Project initialized with PRD.md, prd.json, content/poems.ts
+- All 12 poem-artwork pairs extracted from original PDF
+- US-002 (Content Data Structure) marked as passes: true
+- Images to be copied from source folder
